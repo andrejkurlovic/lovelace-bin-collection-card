@@ -93,7 +93,7 @@ tomorrow_text: Tomorrow
 
 bins:
   - name: General
-    entity: sensor.hollinshome_140l_grey_rubbish_bin_days_until_collection
+    entity: sensor.my_140l_grey_rubbish_bin_days_until_collection
     image: /local/images/bin_general.png
     color: grey
     icon: mdi:delete
@@ -101,19 +101,19 @@ bins:
     action_text: "Put out after 7pm"
 
   - name: Garden
-    entity: sensor.hollinshome_240l_green_garden_bin_days_until_collection
+    entity: sensor.my_240l_green_garden_bin_days_until_collection
     image: /local/images/bin_garden.png
     color: green
     icon: mdi:leaf
 
   - name: Plastic
-    entity: sensor.hollinshome_240l_burgundy_plastic_bin_days_until_collection
+    entity: sensor.my_240l_burgundy_plastic_bin_days_until_collection
     image: /local/images/bin_plastic.png
     color: burgundy
     icon: mdi:recycle
 
   - name: Paper
-    entity: sensor.hollinshome_240l_beige_recycling_bin_days_until_collection
+    entity: sensor.my_240l_beige_recycling_bin_days_until_collection
     image: /local/images/bin_paper.png
     color: beige
     icon: mdi:newspaper-variant
